@@ -1,0 +1,92 @@
+/********* FICHIER Css de la branche : Dev-Contact *******/
+
+
+/* Style du corps de la page Contact : body */
+
+body {
+    font-family: Arial, sans-serif;/* Police de caractère fixé à Arial sinon sans-serif(par défaut)*/
+    color: darkred;/* Couleur du texte fixé au marron dans le corps de la page*/
+    background-image: url("Capture.jpg"); /* Chemin vers l'image d'arrière plan */
+    background-size: cover; /* L'image couvre toute la surface */
+    background-position: 0vmax 0vmax; /* alignement à gauche et en haut de l'image de fond */
+    border:8px solid darkred; /* Bordure de 8px et de couleur marron;*/
+    padding: 10px; /* Espace intérieur à 10px*/ 
+    margin: 0; /* Pas d'espace extérieur*/ 
+}
+
+/* Classe de style de base du texte : style-contact */
+.style-contact {
+    max-width: 400px;/* Largeur maximale du formulaire fixée à 400px; */
+    margin: 2rem auto;/* Espace extérieur au formulaire centré autour du corps à 2 remètres */ 
+    padding: 2rem;/* Espace intérieur au formulaire centré à 2rem; */
+    background: white;/* Couleur de fond blanche pour l'espce formulaire */
+    border-radius: 10px; /* Arrondi des coins du formulaire à 10px */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Classe style style-contact adapté à h1 */
+.style-contact h1 {
+    text-align: center; /* Alignement horizontal du texte de h1 au centre*/
+    margin-bottom: 0.5rem;/* espace extérieur verticale de 0.5rem avec l'élement suivant*/
+}
+
+/* Classe style-contact adapté à P */
+.style-contact p {
+    text-align: center;/* Alignement horizontal du texte de P au centre */
+    margin-bottom: 2rem;/* Marge  verticale de 2 remètres avec l'élement suivant */
+}
+
+/* Forme Formulaire adapté à l'élément fieldset */
+.form-contact fieldset {
+    border: none;/* Aucune bordure */
+    padding: 0;/* Pas d'espace intérieur */
+}
+/* Forme Formulaire adapté à l'élément legend */
+.form-contact legend {
+    font-weight: bold;/* Epaisseur fixé à 700px (bold == 700) */
+    margin-bottom: 1rem;/* espace extérieur verticale de 1 remètre avec l'élement suivant */
+    display: block;/* Affichage du block legend */
+}
+
+/* Forme Formulaire adapté à l'élément label */
+.form-contact label {
+    display: block;/* Affichage du block label */
+    margin-bottom: 0.5rem;/* Marge verticale de 0.5rem avec l'élement suivant */
+    font-weight: 500px;/* Apaisseur fixée à 500px */
+}
+
+/* Forme Formulaire adapté aux éléments input et texterea */
+.form-contact input,
+.form-contact textarea {
+    width: 100%; /* 100% de la largeur de zone de contenu de textarea */
+    padding: 0.75rem;/* espace extérieur à textarea centré à 0.75rem de l'élément suivants */
+    margin-bottom: 1.2rem;/* espace extérieur verticale de 1.2rem avec l'élement suivant */
+    border: 1px solid darkred;/* Bordure des espaces champs de 1px et de couleur marron; */
+    border-radius: 4px;/* Arrondi des coins des espaces champs à 4px; */
+    transition: border-color 0.3s ease; /* Animé de la bordure sur 0.3nsecondes */
+}
+
+/* Forme Formulaire focus et adapté aux éléments input t texterea */ 
+.form-contact input:focus,
+.form-contact textarea:focus {
+   outline: none;/* Suppression de l'affichage par  défaut du avigateur */
+}
+
+/* Forme Formulaire adapté à l'élément Bouton */
+.form-contact button {
+    background-color: darkred;/* Fond rouge foncé pour l'élément button */
+    color: #fff;/* couleur blanche pour le texte de button */
+    padding: 0.75rem 1.5rem;/* 0.75rem de haut et 1.5rem de large  de l'élément button */ 
+    border-radius: 4px;/* Arrondi des coins de l'élément button à 4px */
+    cursor: pointer;/* Changement du curseur en main lorsque l'élément button est survolé */
+    transition: background-color 0.3s ease;/* Animé fluide de l'élément button sur 0.3 secondes */
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .style-contact {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+}
+
